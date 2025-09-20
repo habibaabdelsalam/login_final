@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+    font-family: sans-serif;
+}
+section{
+  display:flex ;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background:url('WhatsApp\ Image\ 2025-09-19\ at\ 17.41.15_7c6770f8.jpg') no-repeat;
+  background-position: center;
+  background-size: cover;
+  animation: animateBg 5s linear infinite;
+}
+@keyframes animateBg {
+  100%{
+    filter: hue-rotate(350deg);
+  }
+}
+.login-box{
+  position: relative;
+  width:400px ;
+  height: 450px;
+  background: transparent;
+  border-radius: 20px;
+    display:flex ;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid rgba(255, 255, 255, .5);
+  backdrop-filter: blur(15px);
+}
+h2{
+  font-size: 2em;
+  text-align: center;
+  color: #fff;
+}
+.input-box{
+  position: relative;
+width: 310px;
+margin: 30px 0;
+border-bottom: 2px solid #fff;
+}
+
+.input-box label{
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  transform: translateY(-50%);
+  font-size: 1em;
+  color: #fff;
+  pointer-events: none;
+  transition: .5s;
+}
+
+.input-box input{
+width: 100%;
+height: 50px;
+background: transparent;
+border: none;
+outline: none;
+font-size: 1em;
+color: #fff;
+padding: 0 35px 0 5px;
+}
+.input-box input:focus~label,
+.input-box input:valid~label{
+top: -5px;
+}
+.input-box .icon{
+  position: absolute;
+  right: 8px;
+  color: #fff;
+  font-size: 1.2em;
+  line-height: 57px;
+}
+.remmber-forget{
+  margin: -15px 0 15px;
+  font-size: .9em;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+}
+
+.remmber-forget label input{
+  margin-right: 3px;
+}
+.remmber-forget a{
+  color: #fff;
+  text-decoration: none;
+}
+.remmber-forget a:hover{
+  text-decoration: underline;
+}
+
+button{
+  width: 100%;
+  height: 40px;
+  background:#fff;
+  border: none;
+  border-radius: 40px;
+  outline: none;
+  font-size: 1em;
+ cursor: pointer;
+ color: #000;
+ font-weight: 500;
+}
+
+.Register{
+  text-align: center;
+  color: #fff;
+  font-size: .9em;
+  margin: 25px 0 10px;
+}
+
+.Register p a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.Register p a:hover{
+  text-decoration: underline;
+}
+
+.centar{
+  width: 350px;
+  height: 400px;
+  background-color: aliceblue;
+  border-radius: 20px;
+}
+@media (max-width:360px) {
+  .login-box{
+    width: 100%;
+    height: 100vh;
+    border: none;
+  border-radius: 0;
+  }
+.input-box{
+  width: 290px;
+}
+}
+  .error{color:#dc3545; font-size:9px; display:none; margin-top:5px;}
+    .invalid{border-color:#dc3545;}
+    @keyframes shake {
+      0%,100%{transform:translateX(0);}
+      20%{transform:translateX(-6px);}
+      40%{transform:translateX(6px);}
+      60%{transform:translateX(-4px);}
+      80%{transform:translateX(4px);}
+    }
+    .shake{animation:shake 0.3s;}
